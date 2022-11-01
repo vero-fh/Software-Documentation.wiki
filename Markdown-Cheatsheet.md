@@ -113,6 +113,13 @@ term
 I need to highlight this ==very important words==.
 ```
 
+## Images
+```
+![](https://cdn.iconscout.com/icon/free/png-256/ubuntu-17-1175077.png)
+```
+![](https://cdn.iconscout.com/icon/free/png-256/ubuntu-17-1175077.png)
+
+
 ## Subscript
 ```
 H~2~O
